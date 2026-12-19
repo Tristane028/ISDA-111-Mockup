@@ -15,4 +15,5 @@ Lecture notes and slides can be accessed here
 We will primarily use *McKinney, W. (2022). Python for data analysis: Data wrangling with pandas, NumPy, IPython, and Jupyter (3rd ed.)* for our reference, but for additional, non-required reading:
 
 *Halavais, A. (2026). An introduction to information studies: Datafying people, places, and things*
+
 *Bergstrom, C., & West, J. (2021). Calling bullshit. Random House Trade Paperbacks*
